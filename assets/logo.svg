@@ -1,0 +1,67 @@
+<svg viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg_mark" x1="253" y1="156" x2="813" y2="727" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5F8F"/>
+      <stop offset="0.32" stop-color="#C547E0"/>
+      <stop offset="0.67" stop-color="#5B2B90"/>
+      <stop offset="1" stop-color="#130A1D"/>
+    </linearGradient>
+    <linearGradient id="heroBody_mark" x1="426" y1="157" x2="720" y2="729" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4F7"/>
+      <stop offset="0.34" stop-color="#FFE0E8"/>
+      <stop offset="0.68" stop-color="#F8D0EC"/>
+      <stop offset="1" stop-color="#C6A6FF" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="heroRim_mark" x1="512" y1="144" x2="644" y2="706" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.38" stop-color="#FFF1F5"/>
+      <stop offset="1" stop-color="#F1C36D"/>
+    </linearGradient>
+    <linearGradient id="heroPlay_mark" x1="445" y1="414" x2="600" y2="573" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5E1"/>
+      <stop offset="0.55" stop-color="#FFD98C"/>
+      <stop offset="1" stop-color="#DA8A24"/>
+    </linearGradient>
+    <filter id="heroShadow_mark" x="86" y="82" width="867" height="739" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="26"/>
+      <feGaussianBlur stdDeviation="32"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.2 0 0 0 0 0.0470588 0 0 0 0 0.286275 0 0 0 0.3 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <filter id="heroGoldBlur_mark" x="417" y="362" width="231" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="9" result="effect1_foregroundBlur_1_1"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#heroShadow_mark)">
+    <path d="M351 186C428 162 508 159 585 175C675 194 754 241 807 318C861 397 873 512 835 618C794 732 709 795 608 793C520 792 432 756 360 691C289 627 243 547 221 462C201 385 204 308 233 247C260 194 300 169 351 186Z" fill="url(#heroBg_mark)"/>
+    <path d="M393 205C460 191 528 195 592 211C666 230 732 269 778 332C824 397 834 477 809 548C780 629 717 694 635 726C547 760 448 748 374 707C312 673 269 616 246 547C224 480 221 407 240 340C263 260 321 220 393 205Z" fill="#FFF9FD" fill-opacity="0.06"/>
+
+    <path d="M529 147C556 147 581 154 604 169C633 187 656 211 674 240C692 269 704 301 709 337C683 317 656 304 626 299C587 293 553 302 525 326C496 351 481 386 479 432C477 474 485 520 503 570C520 619 547 668 587 716C542 700 501 669 467 624C429 574 409 519 406 459C402 397 412 338 436 282C459 225 490 180 529 147Z" fill="none" stroke="url(#heroRim_mark)" stroke-width="13" stroke-linecap="round"/>
+
+    <path d="M520 154C468 167 424 192 391 230C354 272 334 322 332 381C329 437 343 493 375 550C404 603 446 651 501 694C434 687 373 659 327 615C272 563 246 496 249 413C251 327 291 256 370 205C414 176 463 158 520 154Z" fill="url(#heroBody_mark)" fill-opacity="0.98"/>
+
+    <path d="M508 152C469 161 434 177 407 200C364 238 339 287 332 349C327 394 333 440 350 489C312 460 284 423 268 379C248 325 254 271 285 224C327 182 401 156 508 152Z" fill="#2A083A" fill-opacity="0.28"/>
+
+    <path d="M557 180C596 180 629 191 657 213C689 237 710 268 721 307C692 292 662 284 629 284C584 284 548 297 521 324C491 352 478 390 481 440C483 485 497 534 523 587C551 643 590 691 642 729C581 718 527 691 484 652C432 605 404 548 399 481C395 414 406 352 435 297C460 249 499 208 557 180Z" fill="#FFF2F6" fill-opacity="0.18"/>
+
+    <path d="M546 283C584 283 615 294 640 315C664 336 681 365 690 400C660 385 628 379 594 381C552 384 516 397 486 422C490 366 509 321 546 283Z" fill="#FFE0EA" fill-opacity="0.26"/>
+
+    <path d="M423 664C460 690 504 704 557 704C616 704 672 687 721 650C691 709 620 751 538 751C445 751 371 714 327 652C319 641 327 625 343 625L423 664Z" fill="#F0B14C" fill-opacity="0.93"/>
+
+    <path d="M433 418C433 404 448 396 460 403L579 462C591 469 591 487 579 494L460 553C448 560 433 552 433 538V418Z" fill="url(#heroPlay_mark)"/>
+    <g filter="url(#heroGoldBlur_mark)">
+      <path d="M451 419C451 415 456 411 460 413L565 462C569 464 569 470 565 473L460 523C456 525 451 521 451 517V419Z" fill="#FFE8BF" fill-opacity="0.84"/>
+    </g>
+
+    <path d="M618 248C640 270 655 297 663 329C671 363 670 397 659 430" stroke="#FFE8EE" stroke-opacity="0.48" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="718" cy="230" r="9" fill="#F5C36D"/>
+    <circle cx="760" cy="275" r="5.5" fill="#FFF0CE"/>
+    <circle cx="682" cy="210" r="4.5" fill="#FFF0CE"/>
+  </g>
+</svg>

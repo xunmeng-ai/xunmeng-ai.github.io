@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>寻梦AI · 走进故事，演绎你的剧情</title>
+  <meta name="description" content="寻梦AI是一个互动故事与沉浸式剧情创作平台：进入小说里的场景，用行动、台词和选择推进故事，也可以创作场景、阅读其他梦友公开的剧情。">
+  <link rel="canonical" href="https://xunmeng-ai.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="寻梦AI">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="寻梦AI · 走进故事，演绎你的剧情">
+  <meta property="og:description" content="进入小说里的场景，用行动、台词和选择推进故事，也可以创作场景、阅读其他梦友公开的剧情。">
+  <meta property="og:url" content="https://xunmeng-ai.github.io/">
+  <meta property="og:image" content="https://xunmeng-ai.github.io/assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="寻梦AI · 走进故事，演绎你的剧情">
+  <meta name="twitter:description" content="进入小说里的场景，用行动、台词和选择推进故事，也可以创作场景、阅读其他梦友公开的剧情。">
+  <meta name="twitter:image" content="https://xunmeng-ai.github.io/assets/hero.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "寻梦AI",
+    "alternateName": "寻梦AI 互动故事与剧情创作介绍",
+    "url": "https://xunmeng-ai.github.io/",
+    "sameAs": "https://xunmengai.uk/",
+    "inLanguage": "zh-CN",
+    "description": "互动故事与沉浸式剧情创作平台介绍：进入小说里的场景，用行动、台词和选择推进故事。"
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg:#f6f6f7; --card:#ffffff; --ink:#241a2e; --muted:#6f6475; --line:#e9e2ec;
+      --pink:#ff5f8f; --purple:#c547e0; --deep:#5b2b90;
+      --grad:linear-gradient(120deg,#ff5f8f 0%,#c547e0 52%,#5b2b90 100%);
+      --shadow:0 10px 30px rgba(60,24,72,.10);
+      --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; }
+    img { display:block; max-width:100%; }
+    h1,h2,h3,p { margin:0; }
+    .wrap { width:min(100% - 40px,1120px); margin-inline:auto; }
+    .btn { display:inline-flex; align-items:center; gap:8px; min-height:50px; padding:0 30px; border-radius:999px; font-weight:700; font-size:16px; text-decoration:none; border:1px solid transparent; transition:transform .18s ease, box-shadow .18s ease, background .18s ease; cursor:pointer; }
+    .btn-primary { background:var(--grad); color:#fff; box-shadow:0 10px 24px rgba(150,47,148,.32); }
+    .btn-primary:hover { transform:translateY(-2px); box-shadow:0 14px 30px rgba(150,47,148,.4); }
+    .btn-ghost { background:rgba(255,255,255,.12); color:#fff; border-color:rgba(255,255,255,.65); backdrop-filter:blur(4px); }
+    .btn-ghost:hover { background:rgba(255,255,255,.22); transform:translateY(-2px); }
+    .btn svg { width:17px; height:17px; }
+    a:focus-visible, button:focus-visible { outline:3px solid var(--pink); outline-offset:3px; }
+
+    /* header */
+    header { position:sticky; top:0; z-index:50; background:rgba(246,246,247,.86); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+    .nav { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; font-size:19px; letter-spacing:.02em; }
+    .brand img { width:34px; height:34px; border-radius:9px; }
+    .nav-links { display:flex; align-items:center; gap:26px; }
+    .nav-links a { text-decoration:none; color:var(--muted); font-size:15px; font-weight:600; }
+    .nav-links a:hover { color:var(--deep); }
+    .nav-cta { min-height:40px; padding:0 20px; font-size:14px; }
+    @media (max-width:720px){ .nav-links a:not(.nav-cta){display:none;} }
+
+    /* hero */
+    .hero { position:relative; isolation:isolate; min-height:600px; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; overflow:hidden; padding:96px 20px 84px; }
+    .hero-bg { position:absolute; inset:0; z-index:-2; }
+    .hero-bg img { width:100%; height:100%; object-fit:cover; }
+    .hero-bg::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(28,10,38,.62) 0%,rgba(28,10,38,.42) 42%,rgba(28,10,38,.78) 100%); }
+    .hero-inner { max-width:760px; }
+    .kicker { display:inline-block; padding:7px 16px; border-radius:999px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.35); font-size:13px; letter-spacing:.28em; font-weight:600; margin-bottom:22px; }
+    .hero h1 { font-size:clamp(46px,9vw,86px); line-height:1.08; letter-spacing:.02em; font-weight:800; text-shadow:0 6px 30px rgba(0,0,0,.35); }
+    .hero .tagline { margin-top:16px; font-size:clamp(21px,3.6vw,32px); font-weight:700; text-shadow:0 4px 20px rgba(0,0,0,.35); }
+    .hero .lead { margin:20px auto 0; max-width:40em; color:rgba(255,255,255,.9); font-size:clamp(15px,2vw,17px); }
+    .hero-actions { margin-top:34px; display:flex; flex-wrap:wrap; gap:14px; justify-content:center; }
+
+    /* value strip */
+    .values { background:var(--card); border-bottom:1px solid var(--line); }
+    .values .wrap { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; padding-block:34px; }
+    .value { display:flex; gap:14px; align-items:flex-start; }
+    .value .ico { flex:none; width:46px; height:46px; border-radius:13px; display:grid; place-items:center; background:linear-gradient(135deg,#fde7ef,#efe1fb); color:var(--deep); }
+    .value .ico svg { width:23px; height:23px; }
+    .value h3 { font-size:17px; font-weight:800; }
+    .value p { color:var(--muted); font-size:14px; margin-top:2px; }
+    @media (max-width:760px){ .values .wrap{grid-template-columns:1fr;} }
+
+    /* sections */
+    section.block { padding-block:clamp(54px,8vw,88px); }
+    .head { text-align:center; max-width:640px; margin:0 auto 44px; }
+    .head .eyebrow { color:var(--purple); font-weight:800; letter-spacing:.22em; font-size:13px; }
+    .head h2 { margin-top:10px; font-size:clamp(28px,4.4vw,40px); font-weight:800; letter-spacing:.01em; }
+    .head p { margin-top:12px; color:var(--muted); }
+
+    /* steps */
+    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .step { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px 24px; box-shadow:var(--shadow); }
+    .step .num { width:42px; height:42px; border-radius:12px; display:grid; place-items:center; background:var(--grad); color:#fff; font-weight:800; font-size:18px; margin-bottom:16px; }
+    .step h3 { font-size:20px; font-weight:800; }
+    .step p { color:var(--muted); margin-top:8px; font-size:15px; }
+    @media (max-width:760px){ .steps{grid-template-columns:1fr;} }
+    .note { margin-top:22px; text-align:center; color:var(--muted); font-size:14px; }
+
+    /* scene cards */
+    .scenes { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .scene { position:relative; display:block; text-decoration:none; border-radius:20px; overflow:hidden; background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow); transition:transform .2s ease, box-shadow .2s ease; }
+    .scene:hover { transform:translateY(-6px); box-shadow:0 22px 44px rgba(60,24,72,.2); }
+    .scene .ph { aspect-ratio:1/1; overflow:hidden; }
+    .scene .ph img { width:100%; height:100%; object-fit:cover; transition:transform .4s ease; }
+    .scene:hover .ph img { transform:scale(1.05); }
+    .scene .meta { padding:16px 18px 18px; }
+    .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--deep); background:#f1e4f8; border-radius:999px; padding:3px 11px; }
+    .scene h3 { margin-top:10px; font-size:17px; font-weight:800; line-height:1.45; }
+    .scene .go { margin-top:12px; display:inline-flex; align-items:center; gap:6px; color:var(--purple); font-size:14px; font-weight:700; }
+    .scene .go svg { width:15px; height:15px; transition:transform .2s ease; }
+    .scene:hover .go svg { transform:translate(2px,-2px); }
+    @media (max-width:900px){ .scenes{grid-template-columns:repeat(2,1fr);} }
+    @media (max-width:560px){ .scenes{grid-template-columns:1fr;} }
+
+    /* create band */
+    .create { background:var(--card); border-block:1px solid var(--line); }
+    .create .wrap { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .create .box { border:1px solid var(--line); border-radius:20px; padding:34px 30px; background:linear-gradient(160deg,#fff,#fbf4fc); }
+    .create h3 { font-size:23px; font-weight:800; }
+    .create p { color:var(--muted); margin-top:10px; }
+    .create .btn { margin-top:22px; min-height:46px; padding-inline:24px; }
+    .btn-dark { background:#2a1638; color:#fff; }
+    .btn-dark:hover { background:#3d2052; transform:translateY(-2px); }
+    @media (max-width:760px){ .create .wrap{grid-template-columns:1fr;} }
+
+    /* final cta */
+    .final { text-align:center; }
+    .final .panel { border-radius:28px; padding:clamp(44px,7vw,72px) 24px; background:var(--grad); color:#fff; box-shadow:0 24px 50px rgba(120,40,140,.3); }
+    .final h2 { font-size:clamp(28px,4.6vw,42px); font-weight:800; }
+    .final p { margin:14px auto 28px; max-width:34em; color:rgba(255,255,255,.92); }
+    .final .btn { background:#fff; color:var(--deep); }
+    .final .btn:hover { transform:translateY(-2px); }
+
+    footer { border-top:1px solid var(--line); padding:34px 20px 40px; color:var(--muted); font-size:14px; }
+    footer .wrap { display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; }
+    footer img { width:26px; height:26px; border-radius:7px; }
+    footer .fbrand { display:flex; align-items:center; gap:9px; font-weight:700; color:var(--ink); }
+    footer nav { display:flex; gap:20px; flex-wrap:wrap; }
+    footer a { text-decoration:none; }
+    footer a:hover { color:var(--deep); }
+    @media (prefers-reduced-motion:reduce){ *{scroll-behavior:auto!important; transition:none!important;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <img src="assets/logo.svg" alt="寻梦AI 标志">
+        <span>寻梦AI</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#how">怎么玩</a>
+        <a href="#scenes">场景封面</a>
+        <a href="https://xunmengai.uk/help">新手帮助</a>
+        <a class="btn btn-primary nav-cta" href="https://xunmengai.uk/">开始体验
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg"><img src="assets/hero.jpg" alt="夜色庭院中，一位古装女子在烛光下抚琴"></div>
+      <div class="hero-inner">
+        <span class="kicker">互动故事 · 场景演绎</span>
+        <h1>寻梦AI</h1>
+        <p class="tagline">走进故事，演绎你的剧情</p>
+        <p class="lead">选一个小说场景，以自己或某个角色的身份登场。下一句怎么说、下一步怎么走，由你决定，AI 会根据你的行动接着演。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://xunmengai.uk/">开始体验
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#how">先看看怎么玩</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="values" aria-label="平台特点">
+      <div class="wrap">
+        <div class="value">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+          <div><h3>一本本可进入的小说</h3><p>故事圣经提供人物与背景，每个场景都是一段可以亲历的片段。</p></div>
+        </div>
+        <div class="value">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+          <div><h3>行动与台词由你书写</h3><p>自己写下一句，或选用推荐行动，同一场景能演出不同走向。</p></div>
+        </div>
+        <div class="value">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <div><h3>公开剧情互相阅读</h3><p>把演绎出的剧情公开发布，也能看看其他梦友如何演同一段故事。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">第一段剧情</span>
+          <h2>从一个场景开场</h2>
+          <p>不需要写作经验，跟着三步就能拉开帷幕。</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="num">1</span>
+            <h3>选场景</h3>
+            <p>挑一段感兴趣的故事，先看简介：当前发生了什么，有哪些人物。</p>
+          </article>
+          <article class="step">
+            <span class="num">2</span>
+            <h3>定身份</h3>
+            <p>选择登场身份与同台角色，写下这次剧情想达成的目标。</p>
+          </article>
+          <article class="step">
+            <span class="num">3</span>
+            <h3>推进剧情</h3>
+            <p>点「拉开帷幕」，写下行动或台词，也可以选系统推荐的行动。</p>
+          </article>
+        </div>
+        <p class="note">开场和后续演绎都会消耗梦点，具体费用与可用模型以站内页面为准。</p>
+      </div>
+    </section>
+
+    <section class="block" id="scenes" style="padding-top:0;">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">官网真实场景</span>
+          <h2>翻开不同题材的一幕</h2>
+          <p>以下封面均来自寻梦AI官网公开场景，点击任意一张即可进入对应场景页。</p>
+        </div>
+        <div class="scenes">
+          <a class="scene" href="https://xunmengai.uk/scene/1444781797405360256">
+            <span class="ph"><img src="assets/scene-gufeng.jpg" alt="古风场景封面：宝玉下学急见黛玉，一日三秋诉衷肠" loading="lazy"></span>
+            <span class="meta"><span class="tag">古风言情</span><h3>宝玉下学急见黛玉，一日三秋诉衷肠</h3><span class="go">进入场景 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+          </a>
+          <a class="scene" href="https://xunmengai.uk/scene/1444800272357654656">
+            <span class="ph"><img src="assets/scene-kehuan.jpg" alt="科幻场景封面：档案里的通缉令与眼前的真相" loading="lazy"></span>
+            <span class="meta"><span class="tag">科幻悬疑</span><h3>档案里的通缉令与眼前的真相</h3><span class="go">进入场景 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+          </a>
+          <a class="scene" href="https://xunmengai.uk/scene/1444798552021532800">
+            <span class="ph"><img src="assets/scene-xuanyi.jpg" alt="悬疑场景封面：夜探礼堂" loading="lazy"></span>
+            <span class="meta"><span class="tag">悬疑奇幻</span><h3>夜探礼堂</h3><span class="go">进入场景 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+          </a>
+          <a class="scene" href="https://xunmengai.uk/scene/1444798552050761856">
+            <span class="ph"><img src="assets/scene-dushi.jpg" alt="都市场景封面：旧友重逢，地铁站的温暖与自卑" loading="lazy"></span>
+            <span class="meta"><span class="tag">现代都市</span><h3>旧友重逢，地铁站的温暖与自卑</h3><span class="go">进入场景 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+          </a>
+          <a class="scene" href="https://xunmengai.uk/scene/1444780190451386496">
+            <span class="ph"><img src="assets/scene-xingzhen.jpg" alt="刑侦场景封面：警视厅门口遇两大美女" loading="lazy"></span>
+            <span class="meta"><span class="tag">都市刑侦</span><h3>警视厅门口遇两大美女</h3><span class="go">进入场景 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+          </a>
+          <a class="scene" href="https://xunmengai.uk/scene/1444800167373176960">
+            <span class="ph"><img src="assets/scene-moshi.jpg" alt="末世场景封面：美女队长现身，林莫忧显真容震慑幸存者" loading="lazy"></span>
+            <span class="meta"><span class="tag">末世异能</span><h3>美女队长现身：林莫忧显真容震慑幸存者</h3><span class="go">进入场景 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="create block">
+      <div class="wrap">
+        <div class="box">
+          <h3>创作自己的场景</h3>
+          <p>用已有的故事圣经创作场景，也可以上传小说资料生成故事圣经。一个故事圣经可以延伸出多个场景。</p>
+          <a class="btn btn-dark" href="https://xunmengai.uk/">去创作</a>
+        </div>
+        <div class="box">
+          <h3>阅读公开的剧情</h3>
+          <p>同一场景，不同梦友会演绎出不同剧情。公开发布的剧情任何人都能阅读、点赞与评论。</p>
+          <a class="btn btn-dark" href="https://xunmengai.uk/scenes">去逛逛</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="final block">
+      <div class="wrap">
+        <div class="panel">
+          <h2>现在，轮到你登场</h2>
+          <p>进入寻梦AI，选一个场景，写下你的第一句台词。</p>
+          <a class="btn" href="https://xunmengai.uk/">进入寻梦AI
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span class="fbrand"><img src="assets/logo.svg" alt="">寻梦AI · 让每个故事，都有一段回响。</span>
+      <nav>
+        <a href="https://xunmengai.uk/">官网首页</a>
+        <a href="https://xunmengai.uk/help">新手帮助</a>
+        <a href="https://xunmengai.uk/scenes">场景推荐</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
